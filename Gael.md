@@ -10,4 +10,4 @@ longitude = -168.250
 I've always attempted some sort of correction to my inclination during liftoff and so far I have reduced my plane-change requirement delta-V every time to roughly 600m/s but this requirement may be much higher without this pre-emptive correction.
 
 ## Flags
-Gael has two associated flags. The first is Gaeo Tao for peaceful and non-colonial careers or missions within its own SOI or that of the nearest planet [[Niven|Niven]]. The second is Republica Gaelia for colonial and military careers of any size.
+Gael has two associated flags. The first is Gaeo Tao for peaceful and non-colonial careers or missions within its own SOI or that of the nearest planet [[Niven|Niven]]. The second is República Gaelia for colonial and military careers of any size.
