@@ -1,4 +1,3 @@
-# Gael
 ![Gael](http://i.imgur.com/9oFgl82.jpg)
 The starter/home planet. In physical characteristics, Gael is exact in every way to Kerbin to avoid breaking or voiding the designs of every craft made to operate in and enter orbit around Kerbin. In visual characteristics, however, the topology is very different.
 
