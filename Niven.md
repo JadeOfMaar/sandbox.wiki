@@ -1,7 +1,7 @@
 ![Niven](http://i.imgur.com/5T51jzy.jpg)
 [View Directly](http://i.imgur.com/5T51jzy.jpg)
 
-This planet is Venutian in nature, however, its gravity is far from crippling as players may except at planet Eve. Niven also possesses lakes, and is the closest by distance to [[Gael]] which means that transfer windows to it occur the least frequently of all the planets, lesser still than even in stock. Comparably, the difference in semi-major axis between Kerbin and Duna is 7.4 Gm (Gigameters) but between Gael and Niven the difference is 3.5Gm.
+This planet is Venutian in nature, however, its gravity is far from crippling as players may expect at planet Eve. Niven also possesses lakes, and is the closest by distance to [[Gael]] which means that transfer windows to it occur the least frequently of all the planets, lesser still than even in stock. Comparably, the difference in semi-major axis between Kerbin and Duna is 7.4 Gm (Gigameters) but between Gael and Niven the difference is 3.5Gm.
 
 ## Orbital Approach
 * Synchronous orbit altitude: 2,935,203m / 2.935Mm.
