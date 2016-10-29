@@ -6,7 +6,7 @@ This planet is Venutian in nature, however, its gravity is far from crippling as
 ## Orbital Approach
 * Synchronous orbit altitude at this planet is 2,935,203m / 2.935Gm.
 * Ejection dV from Gael is 994m/s
-* Insertion dV is 751m/s
+* Insertion dV at 100km altitude is 751m/s
 * Travel time is 160 days.
 
 ## Flags
