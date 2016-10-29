@@ -2,7 +2,7 @@
 __Currently just a test thing__
 
 
-Galileo's Planet Pack is a star system mod for Kerbal Space Program. Unlike other planet packs which promise new planets to explore in addition to the stock ones, a fraction of which even rearrange the stock planets, this one entirely removes them and replaces the homeworld Kerbin with Gael. This star system contains 27 celestial bodies to explore.
+Galileo's Planet Pack is a star system mod for Kerbal Space Program. Unlike other planet packs which promise new planets to explore in addition to the stock ones, a fraction of which even rearrange the stock planets, this one entirely removes them and replaces the homeworld Kerbin with [[Gael|Gael]]. This star system contains 27 celestial bodies to explore.
 
 Its outermost planet Leto has a semimajor axis 6.02 times as great as the stock star system's outermost planet Eeloo. Comparably, Eeloo's semi-major axis lies between those of the first two of Galileo's gas giant planets Otho and Gauss.
 
