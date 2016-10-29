@@ -1,1 +1,1 @@
-![GPP Signature](http://i.imgur.com/7Zh3Z8c.jpg) [Download](https://github.com/Galileo88/Galileos-Planet-Pack/releases)
+![GPP Signature](http://i.imgur.com/7Zh3Z8c.jpg)
