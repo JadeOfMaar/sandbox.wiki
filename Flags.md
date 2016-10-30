@@ -28,13 +28,13 @@ Venturing into the den of the local [[king of planets|Nero]]? Or operating in hi
 # Border Worlds
 ## Gratian
 ![Grat and Gem](http://i.imgur.com/qXJhFX8t.png) **Grat and Gem/G and G**  
-This flag is associated with the arid planet [[Gratian]] and its moon [[Geminus]]. They are the outermost of the collective rocky planets. Behind them is gas giant territory.
+This flag is associated with the arid planet [[Gratian]] and its moon [[Geminus]]. They are the outermost of the collective rocky planets. Beyond them is gas giant territory.
 ## Hox + Leto
 ![Ice Life](http://i.imgur.com/iogEB23t.png) **(The) Ice Life**  
 A region flag that encompasses the ice planet territory populated by [[Hox]] and [[Leto]]. Given that Hox has plenty to it to be interesting to players and Leto is literally a lonely planet, Leto must share a flag/does not qualify for its own (yet anyway). 
 ## Hox
 ![Hox](http://i.imgur.com/1ygiM0dt.png) **Hox**  
-A discreet flag for the more economic of the ice planets.  
+A discreet flag for the more economy-friendly of the ice planets.  
 ## Icarus
 ![Isle of Ciro](http://i.imgur.com/PqWo3bPt.png) **Isle of Ciro**  
 For the nearest planet to the star Ciro. [[Icarus]] is also particularly eye-pleasing.
