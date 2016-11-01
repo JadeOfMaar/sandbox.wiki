@@ -22,7 +22,7 @@ For operations within the SOI of the beautiful but mischievous gas planet [[Gaus
 ![Purple Moons](http://i.imgur.com/PJRN58pt.png) **Purple Moons**  
 [[Catullus]] and the sub-moon [[Tarsiss]] are special enough of a pair to warrant their own flag.
 ## Nero
-![House of Nero](http://i.imgur.com/OuCeuvOt.png) **House of Nero**  
+![House of Nero](http://i.imgur.com/11kntunt.png) **House of Nero**  
 Venturing into the den of the local [[king of planets|Nero]]? Or operating in his name? Dress regally.
 
 # Border Worlds
