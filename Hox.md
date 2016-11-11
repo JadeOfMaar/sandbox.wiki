@@ -1,2 +1,2 @@
-![Hox](http://i.imgur.com/7tyJujB.jpg)
-[View Directly](http://i.imgur.com/7tyJujB.jpg)
+![Hox](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Hox.jpg)
+[View Directly](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Hox.jpg)
