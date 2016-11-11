@@ -1,2 +1,2 @@
-![Geminus](http://i.imgur.com/fWomeyC.jpg)
-[View Directly](http://i.imgur.com/fWomeyC.jpg)
+![Geminus](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Gratian_Geminus.jpg)
+[View Directly](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Gratian_Geminus.jpg)
