@@ -1,2 +1,2 @@
-![Gauss](http://i.imgur.com/IbEegME.jpg)
-[View Directly](http://i.imgur.com/IbEegME.jpg)
+![Gauss](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Gauss.jpg)
+[View Directly](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Gauss.jpg)
