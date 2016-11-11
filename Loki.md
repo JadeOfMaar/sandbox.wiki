@@ -1,0 +1,2 @@
+![Loki](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Gauss_Loki.jpg)
+[View Directly](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Gauss_Loki.jpg)
