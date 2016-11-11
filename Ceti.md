@@ -1,5 +1,5 @@
-![Ceti](http://i.imgur.com/8uurbt6.jpg)
-[View Directly](http://i.imgur.com/8uurbt6.jpg)
+![Ceti](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Gael_Ceti.jpg)
+[View Directly](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Gael_Ceti.jpg)
 
 The second moon of [[Gael]]. It orbits slightly farther out than its stock counterpart Minmus does and has a slightly greater inclination, making transfer times remarkably longer and effectively introducing VAT to plane changes. Distance and inclination aside, the delta-V investment to secure an orbit around it should be nearly exact to that for Minmus.
 
