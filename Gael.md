@@ -9,7 +9,7 @@ Certain resources, mainly provided and required by certain mods, have greater ab
 For all biomes and situations excluding the KSC, stock experiments have custom science definitions written by myself. There is also custom science for [[Iota]] and [[Gauss]].
 ## Topology
 * The surface of Gael is entirely different, warranting different exploration patterns and load-outs. The biome count is roughly the same as Kerbin but there are different biomes such as: no deserts, no badlands but the addition of valleys and inland water (all lakes and rivers count as this new biome).
-* The anomalies are, of course, in different locations above sea level. Unfortunately, most of the KerbNet stations currently seem to be below sea level. Don't bother trying to eyeball them in flight.
+* The anomalies are, of course, in different locations above sea level. Unfortunately, most of the KerbNet stations currently seem to be below sea level.
 * In most cases (if not on by default) the terrain scatter (rocks and trees) on all planets are tangible, adding to the challenge of landing a craft or driving a rover.
 * The atmosphere itself is deeply defined and may cause aircraft and spacecraft to behave slightly differently.
 
