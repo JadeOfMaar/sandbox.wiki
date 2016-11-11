@@ -1,2 +1,2 @@
-![Thalia](http://i.imgur.com/ikv8bla.jpg)
-[View Directly](http://i.imgur.com/ikv8bla.jpg)
+![Thalia](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Thalia.jpg)
+[View Directly](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Thalia.jpg)
