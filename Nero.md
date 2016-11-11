@@ -1,2 +1,2 @@
-![Nero](http://i.imgur.com/U0zCHTh.jpg)
-[View Directly](http://i.imgur.com/U0zCHTh.jpg)
+![Nero](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Nero.jpg)
+[View Directly](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Nero.jpg)
