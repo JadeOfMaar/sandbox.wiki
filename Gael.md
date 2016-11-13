@@ -4,7 +4,7 @@
 The starter/home planet. In physical characteristics for an otherwise stock game (that is: no mods except this planet pack and its bundles and dependencies), Gael is exact in every way to Kerbin to avoid hampering or crippling the designs of every craft made to operate on and enter orbit around Kerbin. In visual and other physical characteristics, however, there are many differences. Some are very subtle, some are very bold.
 
 ## Resources
-Certain resources, mainly provided and required by certain mods, have greater abundance here than on Kerbin, allowing for certain new ways to have fun adventures and devise or complete challenges without even ever leaving the sphere of influence.
+Certain resources have greater abundance here than on Kerbin (and are accordingly more or less abundant on several other worlds) allowing for new ways to plot or complete adventures and challenges, possibly without even ever leaving the sphere of influence.
 ## Science
 For all biomes and situations excluding the KSC, stock experiments have custom science definitions written by myself. There is also custom science for [[Iota]] and [[Gauss]].
 ## Topology
