@@ -1,6 +1,6 @@
 # Welcome to the galileanplanets wiki! 
 
-[Galileo's Planet Pack](https://github.com/Galileo88/Galileos-Planet-Pack/releases)  (currently version 0.9) is a star system mod for Kerbal Space Program. Unlike other planet packs which promise new planets to explore in addition to the stock ones, a fraction of which even rearrange the stock planets, this one entirely removes them and replaces the homeworld Kerbin with [[Gael]]. This star system contains 26 celestial bodies to explore.
+[Galileo's Planet Pack](https://github.com/Galileo88/Galileos-Planet-Pack/releases)  (version 1.0.0 released) is a star system mod for Kerbal Space Program. Unlike other planet packs which promise new planets to explore in addition to the stock ones, a fraction of which even rearrange the stock planets, this one entirely removes them and replaces the homeworld Kerbin with [[Gael]]. This star system contains 26 celestial bodies to explore.
 
 Its outermost planet [[Leto]] has a semi-major axis 6.02 times as great as the stock star system's outermost planet Eeloo. The orbits of the stock planets Duna, Dres and Jool trail close behind (or within) those of [[Tellumo]], [[Gratian]] and [[Otho]] respectively while Eeloo falls between Otho and [[Gauss]].
 
