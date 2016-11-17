@@ -5,4 +5,4 @@ Among the 26 worlds the one moon of the planet [[Hox]] really stands out. Resour
   
 Unlike [[Hadrian]]'s Methane geysers, the ones to be found here, thanks to some tidal action with its parent, are Water so it's quite okay to shower in them. Unfortunately, there is no atmosphere to allow for breathing in the showers or immediately cleaning one's skin so forget about swimsuits and rubber dukkies.
 
-Cryovalocanism is implemented as a visual feature in SVT and boasts no physical effect on a ship or kerbal. See screenshot on Hadrian's page for a geyser in action.
+Cryovolcanism is implemented as a visual feature in SVT and boasts no physical effect on a ship or kerbal. See screenshot on Hadrian's page for a geyser in action.
