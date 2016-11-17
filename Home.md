@@ -11,8 +11,10 @@ Star system map, Elite: Dangerous style.
 ![Star system map](http://i.imgur.com/6PdzyI6.jpg)
 [View](http://i.imgur.com/6PdzyI6.jpg)
 ***
-Planets, sizes scaled.
+Planets and moons at proper scale.  
+Jool is still bigger than the giants here but these are more dense, and therefore, have more gravity.
 ![Scaled planets](http://i.imgur.com/PfztEKP.jpg)
 [View](http://i.imgur.com/PfztEKP.jpg)
 ***
-Coming soon, distance scales and delta-V map.
+![delta-V map](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/GPP_dV_map_Alpha.png)
+[View](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/GPP_dV_map_Alpha.png)
