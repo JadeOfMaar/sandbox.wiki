@@ -5,4 +5,4 @@ What if the Mün had an atmosphere and geological activity, or if Duna had a lit
   
 For realism (or moreso practicality) concerns, no Thatmo-class atmosphere in this planet pack is actually as nearly-gone as of the actual moon Thatmo from the Outer Planets mod, but it doesn't get any thinner than this and [[Hox]]. Aerodynamic properties of passing craft are still fairly reliable here.
 
-Cryovalocanism, implemented as a visual feature in SVT and boasts no physical effect on a ship or kerbal. In addition to the visual features and decent physical features, Hadrian's high biome count guarantee a very eventful if not entertaining stay.
+Cryovolcanism, implemented as a visual feature in SVT and boasts no physical effect on a ship or kerbal. In addition to the visual features and decent physical features, Hadrian's high biome count guarantee a very eventful if not entertaining stay.
