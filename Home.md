@@ -6,10 +6,41 @@ Its outermost planet [[Leto]] has a semi-major axis 6.02 times as great as the s
 
 The Sun in-game has been replaced by Ciro: with real-world proportions it has modestly lower luminosity, lower mass, higher temperature and nearly 26 surface gravity, effectively putting Gael "farther out" and granting overall colder climates. Yes you will see this name when you select the local star in-game. Ciro classifies as a G0 main sequence star versus the real Sun's G2V.
 
-***
+## System Navigation
 Star system map, Elite: Dangerous style.
 ![Star system map](http://i.imgur.com/6PdzyI6.jpg)
 [View](http://i.imgur.com/6PdzyI6.jpg)
+
+***
+
+### All worlds
+* [[Icarus]]
+* [[Thalia]]
+ * [[Eta]]
+* [[Niven]]
+* [[Gael]]
+ * [[Iota]]
+ * [[Ceti]]
+* [[Tellumo]]
+* [[Gratian]]
+ * [[Geminus]]
+* [[Otho]]
+ * [[Augustus]]
+ * [[Hephaestus]]
+ * [[Jannah]]
+* [[Gauss]]
+ * [[Loki]]
+ * [[Catullus]]
+   * [[Tarsiss]]
+* [[Nero]]
+ * [[Hadrian]]
+ * [[Narisse]]
+ * [[Muse]]
+ * [[Minona]]
+* [[Hox]]
+ * [[Argo]]
+* [[Leto]]
+  
 ***
 Planets and moons at proper scale.  
 Jool is still bigger than the giants here but these are more dense, and therefore, have more gravity.
