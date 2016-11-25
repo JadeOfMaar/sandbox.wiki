@@ -25,4 +25,4 @@ Some places will have nearly or completely no Ore (that should be no shocking ne
 * **Recharge batteries**  
 There are two sizes of karb-electric generators with several times the power of stock fuel cells. They're very good for when nuclear and solar power aren't practical.
 * **Complement life support and cryogenic systems**  
-[Ka] mod's ISRU parts provide the added options to produce Water, Oxygen and LqdHydrogen from Karbonite. With this in mind, imagine how much friendlier planet Eve actually is to life support, given that in stock + [Ka] mod, she is full of it and is a deadly planet.
+[Ka] mod's ISRU parts provide the added options to produce Water, Oxygen and LqdHydrogen from Karbonite. Water and Oxygen are directly required by TAC Life Support, and LqdHydrogen is the fuel of choice for Cryogenic Engines.
