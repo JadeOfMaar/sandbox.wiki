@@ -17,7 +17,7 @@ For all biomes and situations excluding the KSC, stock experiments have custom s
 The Kerbal Space Center is no longer on the planet's equator, making for the addition of the real world challenge of getting vessels from the surface into a stable equatorial orbit. Equator matching is expected to cost up to 340m/s delta-V.
 Its coordinates are,
 > latitude = 8.510 N  
-longitude = 168.250 W 
+longitude = 168.250 W  
 altitude = 26m
 
 ## Flags
