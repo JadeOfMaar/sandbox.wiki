@@ -15,9 +15,10 @@ For all biomes and situations excluding the KSC, stock experiments have custom s
 
 ## KSC Location
 The Kerbal Space Center is no longer on the planet's equator, making for the addition of the real world challenge of getting vessels from the surface into a stable equatorial orbit. Equator matching is expected to cost up to 340m/s delta-V.
-Its location is,
-> latitude = 8.510  
-longitude = -168.250 
+Its coordinates are,
+> latitude = 8.510 N  
+longitude = 168.250 W 
+altitude = 26m
 
 ## Flags
 Gael has two associated [[flags|flags#gael]]. The first is **Gaeo Tao** the default flag, equivalent to the stock Kerbin and Kerbin-Mun flags. The second is **República Gaelia** for play-throughs with huge scopes, especially the mass-colonization kind, or for any military agenda.
