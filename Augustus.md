@@ -1,2 +1,4 @@
 ![Augustus](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Otho_Augustus.jpg)
 [View Directly](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Otho_Augustus.jpg)
+
+Augustus is a dry world with the greatest radius of all the moons except for [[Catullus]]. In some regards it is quite similar to Niven, however its differences lie in more forgiving topology for base-building and roving, new scenic views with a parent body and the inner planets overhead, and more favorable atmospheric conditions for aerodynamic craft. EVA thrusters are inoperable here.
