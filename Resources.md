@@ -3,10 +3,10 @@
 Galileo's Planet Pack adds a 3rd dimension ;) to kerbal Space Program. It places heavy emphasis on resources and the Community Resource Pack and as such they have been fine-tuned per planet, adding the real world challenge of knowing where not to expect certain resources, and the real world reward of finding resources where they're not expected. This will prompt MKS users to build bigger and SCANsats to SCAN harder.
 
 There are special presets for every CRP-supported resource except the RealFuels collection but including:
-* Some KSP Interstellar Extended resources: **LqdHelium, LqdHydrogen, Antimatter**; 
+* Some KSP Interstellar Extended resources: **LqdHelium, LqdHydrogen, Antimatter** (full support for these is coming); 
 * **ArgonGas** for Near Future Technologies (the NFT suite);
 * **Karbonite, Karborundum** for Umbra Space Industries (USI). Among the galilean planets players will find karbonite in very high, very useful amounts and as versatile as Ore and IntakeAir.  
-Full support for KSP Interstellar Extended is coming.
+
 
 ## Resource Abilities
 Starting on Gael and with the Karbonite mod installed, from here on referred to as **[Ka] mod** players will be enabled to:
