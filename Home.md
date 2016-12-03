@@ -5,7 +5,7 @@
 Its outermost planet [[Leto]] has a semi-major axis 6.02 times as great as the stock star system's outermost planet Eeloo. The orbits of the stock planets Duna, Dres and Jool trail close behind (or within) those of [[Tellumo]], [[Gratian]] and [[Otho]] respectively while Eeloo falls between Otho and [[Gauss]].
 
 ## Ciro
-The Sun in-game has been replaced by [[Ciro]], a G6 main sequence star, effectively labeling this system the Ciro System.  
+The Sun in-game has been replaced by [[Ciro]], a G6 main sequence star with the temperature of 5,524K, effectively labeling this system the Ciro System.  
   
 Compared to the real life Sun:
 > * 0.87x luminosity  
