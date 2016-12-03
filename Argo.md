@@ -5,4 +5,4 @@ Among the 27 worlds the one moon of the planet [[Hox]] really stands out. As an 
   
 Argo's geysers, thanks to some tidal action with its parent, are Water so it's quite okay to shower in them. Unfortunately, there is no atmosphere to allow for breathing in the showers or immediately cleaning one's skin so forget about swimsuits and rubber dukkies.
 
-Cryovolcanism is implemented as a visual feature in SVE and boasts no physical effect on a ship or kerbal. This image will be updated soon™ to show some geysers.
+Cryovolcanism is implemented as a visual feature in SVE and boasts no physical effect on a ship or kerbal. The rocks, however, are indeed solid.
