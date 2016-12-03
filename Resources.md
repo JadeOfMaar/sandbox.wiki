@@ -2,10 +2,11 @@
 
 Galileo's Planet Pack adds a 3rd dimension ;) to kerbal Space Program. It places heavy emphasis on resources and the Community Resource Pack and as such they have been fine-tuned per planet, adding the real world challenge of knowing where not to expect certain resources, and the real world reward of finding resources where they're not expected. This will prompt MKS users to build bigger and SCANsats to SCAN harder.
 
-There are special presets for every CRP-supported resource except XenonGas and the RealFuels collection but including:
-* Some KSP Interstellar resources: **LqdHelium, LqdHydrogen, Antimatter**; 
+There are special presets for every CRP-supported resource except the RealFuels collection but including:
+* Some KSP Interstellar Extended resources: **LqdHelium, LqdHydrogen, Antimatter**; 
 * **ArgonGas** for Near Future Technologies (the NFT suite);
-* **Karbonite, Karborundum** for Umbra Space Industries (USI). Among the galilean planets players will find karbonite in very high, very useful amounts and as versatile as Ore and IntakeAir.
+* **Karbonite, Karborundum** for Umbra Space Industries (USI). Among the galilean planets players will find karbonite in very high, very useful amounts and as versatile as Ore and IntakeAir.  
+Full support for KSP Interstellar Extended is coming.
 
 ## Resource Abilities
 Starting on Gael and with the Karbonite mod installed, from here on referred to as **[Ka] mod** players will be enabled to:
@@ -26,3 +27,6 @@ Some places will have nearly or completely no Ore (that should be no shocking ne
 There are two sizes of karb-electric generators with several times the power of stock fuel cells. They're very good for when nuclear and solar power aren't practical.
 * **Complement life support and cryogenic systems**  
 [Ka] mod's ISRU parts provide the added options to produce Water, Oxygen and LqdHydrogen from Karbonite. Water and Oxygen are directly required by TAC Life Support, and LqdHydrogen is the fuel of choice for Cryogenic Engines.
+
+## Spoiler
+Atmosphere compositions (when percentages are shown) in the dossier images account for the presence of usable atmospheric resources. All atmospheres have a resource buffer, but simply, not all percentages are shown.
