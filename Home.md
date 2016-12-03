@@ -13,7 +13,8 @@ Compared to the real life Sun:
 * 1.02x solar radii  
   
 Compared to in-game stock Sun:
-> * 1.08x solar masses  
+> * 0.87x luminosity  
+* 1.08x solar masses  
 * 0.27x solar radii  
 * 14.7x surface gravity (reference amount is 1.747g).
   
