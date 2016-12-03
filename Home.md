@@ -5,9 +5,9 @@
 Its outermost planet [[Leto]] has a semi-major axis 6.02 times as great as the stock star system's outermost planet Eeloo. The orbits of the stock planets Duna, Dres and Jool trail close behind (or within) those of [[Tellumo]], [[Gratian]] and [[Otho]] respectively while Eeloo falls between Otho and [[Gauss]].
 
 ## Ciro
-The Sun in-game has been replaced by Ciro, effectively labeling this system the Ciro System. Compared to the stock Sun and its logical inconsistencies, Ciro boasts slightly higher luminosity, more mass, higher temperature and nearly 26 surface gravity, but one third of the stock Sun's radius, effectively putting Gael and the inner planets "farther out" and granting overall colder climates. Yes you will see this name when you select the local star in-game. Ciro classifies as a G0 main sequence star versus the real Sun's G2V.  
+The Sun in-game has been replaced by Ciro, effectively labeling this system the Ciro System. Compared to the real life Sun, Ciro boasts slightly lower luminosity (0.87x), lower mass (0.96x) and 1.02 solar radii in size. In-game and of the stock Sun it boasts 1.08 stellar masses, 0.27 solar radii and 14.7x thesurface gravity (reference amount is 1.747g).
   
-_Due to some game limitations and design conditions we had to leave its temperature in-game identical to Sun._
+_Due to some game limitations and design conditions we had to leave its temperature in-game identical to Sun and disable/remove its atmosphere. Full details will be expressed on its pending [[page|Ciro]]._
 
 ## System Navigation
 Star system map, Elite: Dangerous style.
