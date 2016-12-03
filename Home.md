@@ -5,7 +5,17 @@
 Its outermost planet [[Leto]] has a semi-major axis 6.02 times as great as the stock star system's outermost planet Eeloo. The orbits of the stock planets Duna, Dres and Jool trail close behind (or within) those of [[Tellumo]], [[Gratian]] and [[Otho]] respectively while Eeloo falls between Otho and [[Gauss]].
 
 ## Ciro
-The Sun in-game has been replaced by Ciro, effectively labeling this system the Ciro System. Compared to the real life Sun, Ciro boasts slightly lower luminosity (0.87x), lower mass (0.96x) and 1.02 solar radii in size. In-game and of the stock Sun it boasts 1.08 stellar masses, 0.27 solar radii and 14.7x thesurface gravity (reference amount is 1.747g).
+The Sun in-game has been replaced by Ciro, effectively labeling this system the Ciro System.  
+  
+Compared to the real life Sun:
+> * 0.87x luminosity  
+* 0.96x solar mass  
+* 1.02x solar radii in size.  
+  
+Compared to in-game stock Sun:
+> * 1.08x stellar masses  
+* 0.27x solar radii  
+* 14.7x surface gravity (reference amount is 1.747g).
   
 _Due to some game limitations and design conditions we had to leave its temperature in-game identical to Sun and disable/remove its atmosphere. Full details will be expressed on its pending [[page|Ciro]]._
 
