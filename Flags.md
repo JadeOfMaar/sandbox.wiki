@@ -28,7 +28,7 @@ Venturing into the den of the local [[king of planets|Nero]]? Or operating in hi
 
 # Border Worlds
 ## Gratian
-![Grat and Gem](http://i.imgur.com/qXJhFX8t.png) **Grat and Gem/G and G**  
+![Grat and Gem](http://i.imgur.com/3Hzi1hUt.png) **Grat and Gem/G and G**  
 This flag is associated with the arid planet [[Gratian]] and its moon [[Geminus]]. They are the outermost of the collective rocky planets. Beyond them is gas giant territory.
 ## Hox + Leto
 ![Ice Life](http://i.imgur.com/iogEB23t.png) **(The) Ice Life**  
