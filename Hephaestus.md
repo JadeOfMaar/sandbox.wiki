@@ -1,2 +1,4 @@
 ![Hephaestus](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Otho_Hephaestus.jpg)
 [View Directly](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Otho_Hephaestus.jpg)
+
+The second moon of [[Otho]]. Incidentally, its gravity is deceptive in that it lives up to its name. It ought to have a much stronger pull due to being found to be rich in resources for operations associated with construction and non-solar power. Alongside [[Jannah]] or another very small moon of one of the other gas giants, Hephaestus may prove quite troublesome for SCANsat probes to fully and efficiently map its terrain. Its sphere of influence reaches just barely above the optimal range for high-resolution altimetry scanners.
