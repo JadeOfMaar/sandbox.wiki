@@ -16,7 +16,7 @@ Certain [[resources]] have greater abundance here than on Kerbin (and are accord
 * 0.15% Helium
 
 ## Science
-For all biomes and situations excluding the KSC, stock experiments have custom science definitions written by myself. There is also custom science for [[Iota]] and [[Gauss]].
+For all biomes and situations excluding the KSC, stock experiments have custom science definitions written by myself. There is also custom science for [[Iota]] and [[Ceti]].
 ## Topology
 * The surface of Gael is entirely different, warranting different exploration patterns and load-outs. The biome count is roughly the same as Kerbin but there are different biomes such as: no deserts, no badlands but the addition of valleys and inland water (all lakes and rivers count as this new biome).
 * The anomalies are, of course, in different locations above sea level. Unfortunately, most of the KerbNet stations currently seem to be below sea level.
