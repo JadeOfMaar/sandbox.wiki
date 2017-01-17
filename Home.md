@@ -17,13 +17,11 @@ Compared to in-game stock Sun:
 * 1.08x solar masses  
 * 0.27x solar radii  
 * 14.7x surface gravity (reference amount is 1.747g).
-  
-_Due to some game limitations and design conditions we had to leave its temperature in-game identical to Sun and disable/remove its atmosphere._
 
 ## System Navigation
 Star system map, Elite: Dangerous style.
-![Star system map](http://i.imgur.com/6PdzyI6.jpg)
-[View](http://i.imgur.com/6PdzyI6.jpg)
+![Star system map](https://raw.githubusercontent.com/JadeOfMaar/galileanplanets/master/Dossier/Dossier%20-%20System.jpg)
+[View](https://raw.githubusercontent.com/JadeOfMaar/galileanplanets/master/Dossier/Dossier%20-%20System.jpg)
 
 ***
 
@@ -61,5 +59,5 @@ Jool is still bigger than the giants here but these are more dense, and therefor
 ![Scaled planets](http://i.imgur.com/PfztEKP.jpg)
 [View](http://i.imgur.com/PfztEKP.jpg)
 ***
-![delta-V map](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/GPP_dV_map_Alpha.png)
-[View](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/GPP_dV_map_Alpha.png)
+![delta-V map](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/GPP_dVmap.png)
+[View](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/GPP_dVmap.png)
