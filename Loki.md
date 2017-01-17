@@ -1,2 +1,4 @@
 ![Loki](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Gauss_Loki.jpg)
 [View Directly](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Gauss_Loki.jpg)
+
+Indeed Loki is a mischievous moon. Its looks inspire negative responses and it possesses a small fraction of the fear factor [[Thalia]] is known for. Exercise caution when approaching and bring someone who can keep the merriment flowing. On the other hand, Loki is the best place to land and witness a number of great vistas in vacuum such as the Shadow Fest, where [[Catullus]], [[Tarsiss]] and itself cast shadows upon their parent [[Gauss]], even all at once eventually; and to merely observe as the purple moons pass by close overhead.
