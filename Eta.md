@@ -1,4 +1,0 @@
-![Eta](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Thalia_Eta.jpg)
-[View Directly](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Thalia_Eta.jpg)
-
-Eta happens to be the one to set the baseline for what is considered something greater than a space potato. In close 2nd place is [[Argo]], moon of the farthest planet that has moons. Interestingly, Eta skirts the edge of its parent [[Thalia]]'s sphere of influence. It's as though Eta itself is frightened by Thalia and stays in the corner. Players may find themselves landing here more than they expect if they intend to develop any long-term operations on or around Thalia, especially with base-building or life support mods.
