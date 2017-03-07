@@ -1,4 +1,0 @@
-![Augustus](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Otho_Augustus.jpg)
-[View Directly](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Otho_Augustus.jpg)
-
-Augustus, the first moon of the innermost gas giant [[Otho]], is a dry yet majestic world with the greatest radius of all the moons except for [[Catullus]]. In some regards it is quite similar to [[Niven]]. Its differences lie in potentially more surface area with forgiving topology for base-building and roving, less gravity, new scenic views with a parent body and the inner planets overhead, and a cooler, more favorable atmospheric environment for aerodynamic craft. It may also be less than as dry as Niven is. EVA thrusters are inoperable here.
