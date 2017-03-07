@@ -1,2 +1,0 @@
-![Minona](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Nero_Minona.jpg)
-[View Directly](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Nero_Minona.jpg)
