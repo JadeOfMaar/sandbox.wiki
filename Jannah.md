@@ -1,2 +1,0 @@
-![Jannah](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Otho_Jannah.jpg)
-[View Directly](https://github.com/JadeOfMaar/galileanplanets/raw/master/Dossier/Dossier%20-%20Otho_Jannah.jpg)
